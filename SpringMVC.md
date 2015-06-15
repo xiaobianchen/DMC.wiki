@@ -1,4 +1,5 @@
-Welcome to the SpringMVC wiki!
+Welcome to the DMC wiki!
 
 Document:
-http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html
+springmvc: http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html
+
